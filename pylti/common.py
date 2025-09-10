@@ -20,6 +20,7 @@ log = logging.getLogger('pylti.common')  # pylint: disable=invalid-name
 
 LTI_PROPERTY_LIST = [
     'oauth_consumer_key',
+    'lti_message_type',
     'launch_presentation_return_url',
     'user_id',
     'oauth_nonce',
@@ -38,7 +39,12 @@ LTI_PROPERTY_LIST = [
     'lti_message',
     'lti_version',
     'roles',
-    'lis_outcome_service_url'
+    'lis_outcome_service_url',
+    'accept_media_types',
+    'accept_multiple',
+    'accept_presentation_document_targets',
+    'accept_unsigned',
+    'content_item_return_url',
 ]
 
 
